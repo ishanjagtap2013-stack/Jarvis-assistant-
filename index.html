@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#06152c">
+  <meta name="description" content="Your personal voice-enabled JARVIS assistant">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <title>J.A.R.V.I.S. Assistant</title>
+</head>
+<body>
+<main class="shell">
+  <header>
+    <div class="brand">J.A.R.V.I.S.</div>
+    <div class="status"><i></i><span id="systemStatus">SYSTEM READY</span></div>
+  </header>
+
+  <section class="hero">
+    <div class="orb" aria-hidden="true">
+      <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+      <div class="core">J</div>
+    </div>
+    <p class="eyebrow">PERSONAL AI INTERFACE</p>
+    <h1 id="greeting">Good day.</h1>
+    <p id="status" aria-live="polite">Your assistant is ready.</p>
+    <div class="controls">
+      <button id="listen" class="primary">🎙 TALK TO JARVIS</button>
+      <button id="stop" class="secondary">■ Stop speaking</button>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-title">CONVERSATION <button id="clear" class="clear">CLEAR</button></div>
+    <div id="log" class="log" aria-live="polite">
+      <p class="muted">JARVIS: Systems initialized. Try “What time is it?” or “Open YouTube”.</p>
+    </div>
+    <form id="manual">
+      <input id="command" placeholder="Type a command..." autocomplete="off" aria-label="Type a command">
+      <button type="submit">SEND</button>
+    </form>
+  </section>
+
+  <section class="quick">
+    <div class="panel-title">QUICK COMMANDS</div>
+    <div class="chips">
+      <button data-command="What time is it?">Time</button>
+      <button data-command="What is today's date?">Date</button>
+      <button data-command="Tell me a joke">Joke</button>
+      <button data-command="Open YouTube">Open YouTube</button>
+      <button data-command="Help">Help</button>
+    </div>
+  </section>
+  <footer>JARVIS PERSONAL ASSISTANT · ANDROID WEB APP</footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

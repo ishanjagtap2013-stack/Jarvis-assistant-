@@ -1,0 +1,9 @@
+{
+  "name": "JARVIS Personal Assistant",
+  "short_name": "JARVIS",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#06101f",
+  "theme_color": "#06152c",
+  "description": "A voice-enabled personal assistant starter app"
+}
